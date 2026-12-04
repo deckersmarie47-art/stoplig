@@ -8,8 +8,6 @@ input.onButtonPressed(Button.B, function () {
         . . # . .
         `)
     basic.pause(5000)
-    Kitronik_STOPbit.trafficLightState(Kitronik_STOPbit.LightStates.Stop)
-    basic.clearScreen()
     Kitronik_STOPbit.trafficLightLED(Kitronik_STOPbit.LightColours.Yellow, Kitronik_STOPbit.DisplayLights.On)
     basic.showLeds(`
         . . # . .
